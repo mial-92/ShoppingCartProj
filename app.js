@@ -40,9 +40,7 @@ function inject(item, index) {
   );}
 item.forEach(inject);
 
-
 // ADD BUTTONS
-
 const buttons = document.querySelectorAll(".add");
 buttons.forEach((button) =>
   button.addEventListener("click", function(event) { // waits for someone to click it
@@ -51,7 +49,6 @@ buttons.forEach((button) =>
     // finds the product card containing that button, gets that product
     addToCart(item[dataItem], dataItem);
   }));
-
 // MINUS BUTTONS
 const minusButtons = document.querySelectorAll(".minus");
 minusButtons.forEach((button) =>
@@ -113,7 +110,6 @@ function removeFromCart(item, id) {
     updateTotal();
     document.querySelector(".pop").style.display = "block";
   }}
-
 // UPDATE QUANTITY ON PRODUCT CARD
 function updateQuantity(id) {
   let quantity = document.getElementById("quantity" + id);
