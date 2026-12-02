@@ -1,24 +1,141 @@
 let item = [
-    {Name: "Ariana Grande: Ari Eau De Parfum(3.4 OZ)", Price: "72.99", Stock: "81", img:"photos/ArianaGrande.avif"},
-    {Name: "Billie Eilish Eau De Parfum(3.4 OZ)", Price: "82.99", Stock: "64", img:"photos/Billie Eilish.avif"},
-    {Name: "Burberry: For Women Eau De Parfum(3.4 OZ)", Price: "145.99", Stock: "73", img:"photos/Burberry1.webp"},
-    {Name: "Burberry: Goddess Eau De Parfum(3.4 OZ)", Price: "181.99", Stock: "43", img:"photos/Burberry2.avif"},
-    {Name: "Carolina Herrera: Good Girl Eau De Parfum(2.7 OZ)", Price: "164.99", Stock: "17", img:"photos/Carolina Herrera.avif"},
-    {Name: "Coach: Floral Eau De Parfum(3.0 OZ)", Price: "129.99", Stock: "86", img:"photos/Coach.webp"},
-    {Name: "Gucci: Flora Gorgeous Gardenia Eau De Parfum(3.4 OZ)", Price: "181.99", Stock: "79", img:"photos/gucci.avif"},
-    {Name: "Jimmy Choo: I Want Choo Eau De Parfum(3.4 OZ)", Price: "150.99", Stock: "115", img:"photos/JimmyChoo.webp"},
-    {Name: "Lancome: La Vie Est Belle Eau De Parfum(3.4 OZ)", Price: "164.99", Stock: "92", img:"photos/Lancome.webp"},
-    {Name: "Lattafa: Dynasty Eau de Parfum(3.4 OZ)", Price: "50.99", Stock: "21", img:"photos/Lattafa.webp"},
-    {Name: "Marc Jacobs: Perfect Eau De Parfum(3.4 OZ)", Price: "165.99", Stock: "42", img:"photos/MarcJacobs1.webp"},
-    {Name: "Marc Jacobs: Daisy Love Eau De Toilette(3.4 OZ)", Price: "142.99", Stock: "56", img:"photos/MarcJacobs2.webp"},
-    {Name: "Paris Hilton: Heiress Eau De Parfum(3.4 OZ)", Price: "70.99", Stock: "12", img:"photos/Paris Hilton.webp"},
-    {Name: "Ralph Lauren: Romance Eau De Parfum(3.4 OZ)", Price: "140.99", Stock: "39", img:"photos/Ralph Lauren.avif"},
-    {Name: "Valentino: Donna Born In Roma Coral Fantasy Eau De Parfum(3.4 OZ)", Price: "180.00", Stock: "32", img:"photos/Valentino1.avif"},
-    {Name: "Valentino: Donna Born In Roma Eau De Parfum(3.4 OZ)", Price: "180.99", Stock: "11", img:"photos/valentino2.webp"},
-    {Name: "Versace: Bright Crystal Eau De Toilette(3.0 OZ)", Price: "128.99", Stock: "43", img:"photos/versace.webp"},
-    {Name: "Yves Saint Laurent: Mon Paris Eau De Parfum(3.0 OZ)", Price: "162.99", Stock: "65", img:"photos/Yves Saint Laurent.avif"},
-    {Name: "Ella's poopy shoe", Price: "0.02", Stock: "2", img:"photos/zella.jpg"},
-    {Name: "Olivia Bee", Price: "52.66", Stock: "1", img:"photos/zliverbee.jpg"}
+    {Name: "Ariana Grande: Ari Eau De Parfum(3.4 OZ)", 
+      Price: "72.99", 
+      Stock: "81", 
+      Category: "Perfume", 
+      img:"photos/ArianaGrande.avif"},
+
+    {Name: "Billie Eilish Eau De Parfum(3.4 OZ)", 
+      Price: "82.99", 
+      Stock: "64", 
+      Category: "Perfume",
+      img:"photos/Billie Eilish.avif"},
+
+    {Name: "Burberry: For Women Eau De Parfum(3.4 OZ)", 
+      Price: "145.99", 
+      Stock: "73", 
+      Category: "Perfume",
+      img:"photos/Burberry1.webp"},
+
+    {Name: "Burberry: Goddess Eau De Parfum(3.4 OZ)", 
+      Price: "181.99", 
+      Stock: "43", 
+      Category: "Perfume",
+      img:"photos/Burberry2.avif"},
+
+    {Name: "Carolina Herrera: Good Girl Eau De Parfum(2.7 OZ)", 
+      Price: "164.99", 
+      Stock: "17", 
+      Category: "Perfume",
+      img:"photos/Carolina Herrera.avif"},
+
+    {Name: "Coach: Floral Eau De Parfum(3.0 OZ)", 
+      Price: "129.99", 
+      Stock: "86", 
+      Category: "Perfume",
+      img:"photos/Coach.webp"},
+
+    {Name: "Gucci: Flora Gorgeous Gardenia Eau De Parfum(3.4 OZ)", 
+      Price: "181.99", 
+      Stock: "79", 
+      Category: "Perfume",
+      img:"photos/gucci.avif"},
+
+    {Name: "Jimmy Choo: I Want Choo Eau De Parfum(3.4 OZ)",
+      Price: "150.99", 
+      Stock: "115", 
+      Category: "Perfume",
+      img:"photos/JimmyChoo.webp"},
+
+    {Name: "Lancome: La Vie Est Belle Eau De Parfum(3.4 OZ)", 
+      Price: "164.99", 
+      Stock: "92", 
+      Category: "Perfume",
+      img:"photos/Lancome.webp"},
+
+    {Name: "Lattafa: Dynasty Eau de Parfum(3.4 OZ)", 
+      Price: "50.99", 
+      Stock: "21", 
+      Category: "Perfume",
+      img:"photos/Lattafa.webp"},
+
+    {Name: "Marc Jacobs: Perfect Eau De Parfum(3.4 OZ)", 
+      Price: "165.99", 
+      Stock: "42", 
+      Category: "Perfume",
+      img:"photos/MarcJacobs1.webp"},
+
+    {Name: "Marc Jacobs: Daisy Love Eau De Toilette(3.4 OZ)", 
+      Price: "142.99", 
+      Stock: "56", 
+      Category: "Perfume",
+      img:"photos/MarcJacobs2.webp"},
+
+    {Name: "Paris Hilton: Heiress Eau De Parfum(3.4 OZ)", 
+      Price: "70.99", 
+      Stock: "12", 
+      Category: "Perfume",
+      img:"photos/Paris Hilton.webp"},
+
+    {Name: "Ralph Lauren: Romance Eau De Parfum(3.4 OZ)", 
+      Price: "140.99", 
+      Stock: "39", 
+      Category: "Perfume",
+      img:"photos/Ralph Lauren.avif"},
+
+    {Name: "Valentino: Donna Born In Roma Coral Fantasy Eau De Parfum(3.4 OZ)", 
+      Price: "180.00", 
+      Stock: "32", 
+      Category: "Perfume",
+      img:"photos/Valentino1.avif"},
+
+    {Name: "Valentino: Donna Born In Roma Eau De Parfum(3.4 OZ)", 
+      Price: "180.99", 
+      Stock: "11", 
+      Category: "Perfume",
+      img:"photos/valentino2.webp"},
+
+    {Name: "Versace: Bright Crystal Eau De Toilette(3.0 OZ)", 
+      Price: "128.99", 
+      Stock: "43", 
+      Category: "Perfume",
+      img:"photos/versace.webp"},
+
+    {Name: "Yves Saint Laurent: Mon Paris Eau De Parfum(3.0 OZ)", 
+      Price: "162.99", 
+      Stock: "65", 
+      Category: "Perfume",
+      img:"photos/Yves Saint Laurent.avif"},
+
+    {Name: "Ella's poopy shoe", 
+      Price: "0.02", 
+      Stock: "2", 
+      Category: "Others",
+      img:"photos/zella.jpg"},
+
+    {Name: "Olivia Bee", 
+      Price: "52.66", 
+      Stock: "1", 
+      Category: "Others",
+      img:"photos/zliverbee.jpg"},
+
+    {Name: "Irene P", 
+      Price: "5.99", 
+      Stock: "999", 
+      Category: "Others",
+      img:"photos/ireneweng.jpg"},
+
+      {Name: "Eva", 
+      Price: "22.99", 
+      Stock: "2", 
+      Category: "Others",
+      img:"photos/eva.jpg"},
+
+      {Name: "JoaAAAAAAAAAAAAn", 
+      Price: "12.99", 
+      Stock: "999", 
+      Category: "Others",
+      img:"photos/joann.jpg"},
 ]
 
 let cart = {};
@@ -44,7 +161,6 @@ item.forEach(inject);
 const filterButtons = document.querySelectorAll(".filter");
 
 // ADD BUTTONS
-
 const buttons = document.querySelectorAll(".add");
 buttons.forEach((button) =>
   button.addEventListener("click", function(event) { // waits for someone to click it
@@ -53,7 +169,6 @@ buttons.forEach((button) =>
     // finds the product card containing that button, gets that product
     addToCart(item[dataItem], dataItem);
   }));
-
 // MINUS BUTTONS
 const minusButtons = document.querySelectorAll(".minus");
 minusButtons.forEach((button) =>
@@ -115,7 +230,6 @@ function removeFromCart(item, id) {
     updateTotal();
     document.querySelector(".pop").style.display = "block";
   }}
-
 // UPDATE QUANTITY ON PRODUCT CARD
 function updateQuantity(id) {
   let quantity = document.getElementById("quantity" + id);
@@ -136,3 +250,8 @@ function updateTotal() {
     "beforeend",
     `<p id="total-price">${cartTotal.toFixed(2)}</p>`
   );}
+
+  // Filter
+const filters = document.querySelectorAll(".filter");
+filters.forEach((filter) => 
+  filter.addEventListener)
