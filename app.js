@@ -127,7 +127,7 @@ let item = [
 
       {Name: "Eva", 
       Price: "22.99", 
-      Stock: "2", 
+      Stock: "37", 
       Category: "Others",
       img:"photos/eva.jpg"},
 
@@ -200,7 +200,6 @@ function addToCart(item, id) {
           <p id="${id}amt">×1</p>
         </div>`
       );}
-
     updateQuantity(id);
     updateTotal();
     document.querySelector(".pop").style.display = "block";
@@ -248,7 +247,23 @@ function updateTotal() {
     `<p id="total-price">${cartTotal.toFixed(2)}</p>`
   );}
 
-  // Filter
-const filters = document.querySelectorAll(".filter");
-filters.forEach((filter) => 
-  filter.addEventListener)
+  // FILTER
+const filterButton = document.querySelectorAll(".filter");
+filterButton.forEach((filter) => 
+  filter.addEventListener("click", function(event) {
+    let olivialu = event.target.closest(".filter").getAttribute("data-item"); 
+    console.log(olivialu);
+    filterByCat(olivualu);
+  })
+)
+
+function filterByCat(category) {
+  document.querySelectorAll(".card").forEach((box) => {
+    let boxCate = box.getAttribute("data-category");
+    if (boxCate === category) {
+      box.style.display = "flex";
+    } else {
+      box.style.display = "none";
+    }
+  });
+}
