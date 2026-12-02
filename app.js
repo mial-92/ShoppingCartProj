@@ -40,6 +40,8 @@ function inject(item, index) {
   );}
 item.forEach(inject);
 
+// Filter Buttons
+const filterButtons = document.querySelectorAll(".filter");
 
 // ADD BUTTONS
 
