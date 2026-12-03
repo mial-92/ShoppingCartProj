@@ -44,7 +44,7 @@ body {
   color: #f1faff;
   width: 36rem;
   height: 55rem;
-  margin: 2.5rem 5rem;
+  margin: 15px;
   border-radius: 0.8rem;
   align-items: center;
 }
@@ -73,11 +73,9 @@ body {
   justify-content: center;
   gap: 15px;
 }
-
 .button-container p {
   font-size: 2rem;
 }
-
 .button-container button {
   width: 4rem;
   height: 3rem;
@@ -88,13 +86,12 @@ body {
   font-size: 2rem;
   cursor: pointer;
 }
-
 .container {
-  border:1px solid #fff8ef;
   display: flex;
   flex-direction: row;
   flex-wrap: wrap;
-  justify-content: space-around;
+  justify-content: center;
+  gap: 30px;
 }
 .card-btn:hover {
   background-color: #ebc19d;
@@ -144,7 +141,9 @@ font-weight: bold;
 .filters {
   display: flex;
   justify-content: center;
-  gap: 15px;
+  align-items: center;
+  gap: 30px;
+  margin: 30px;
 }
 .filter {
   background-color: #bde2ec;

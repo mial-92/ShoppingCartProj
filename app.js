@@ -144,7 +144,7 @@ const container = document.querySelector(".container");
 function inject(item, index) {
   container.insertAdjacentHTML(
     "beforeend",
-      `<div class="card" data-item="${index}">
+      `<div class="card" data-item="${index}" data-category="${item.Category}">
         <h2 class="card-title">${item.Name}</h2>
         <img class="card-img" src="${item.img}" alt="${item.img}">
         <b><p class="card-price">$${item.Price}</p></b>
