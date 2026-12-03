@@ -107,7 +107,7 @@ let item = [
       Category: "Perfume",
       img:"photos/Yves Saint Laurent.avif"},
 
-    {Name: "Ella's poopy shoe", 
+    {Name: "Poopy shoe", 
       Price: "0.02", 
       Stock: "2", 
       Category: "Others",
@@ -119,23 +119,29 @@ let item = [
       Category: "Others",
       img:"photos/zliverbee.jpg"},
 
-    {Name: "Irene P", 
+    {Name: "Irene P Weng", 
       Price: "5.99", 
       Stock: "999", 
       Category: "Others",
       img:"photos/ireneweng.jpg"},
 
-      {Name: "Eva", 
+    {Name: "Eva Yaroslavskiy", 
       Price: "22.99", 
       Stock: "37", 
       Category: "Others",
       img:"photos/eva.jpg"},
 
-      {Name: "JoaAAAAAAAAAAAAn", 
+    {Name: "JoaAAAAAAAAAAAAn Lin", 
       Price: "12.99", 
       Stock: "999", 
       Category: "Others",
       img:"photos/joann.jpg"},
+
+    {Name: "Ella Jiang", 
+      Price: "2.99", 
+      Stock: "1", 
+      Category: "Others",
+      img:"photos/happy.jpg"}
 ]
 
 let cart = {};
@@ -259,9 +265,9 @@ filterButton.forEach((filter) =>
 
 function filterByCat(category) {
   document.querySelectorAll(".card").forEach((box) => {
-    let boxCat = box.getAttribute("data-category");
+    let gerald = box.getAttribute("data-category");
 
-    if (category === "All" || boxCat === category) {
+    if (category === "All" || gerald === category) {
       box.style.display = "flex";
     } else {
       box.style.display = "none";
