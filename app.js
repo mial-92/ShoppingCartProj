@@ -253,14 +253,15 @@ filterButton.forEach((filter) =>
   filter.addEventListener("click", function(event) {
     let olivialu = event.target.closest(".filter").getAttribute("data-item"); 
     console.log(olivialu);
-    filterByCat(olivualu);
+    filterByCat(olivialu);
   })
-)
+);
 
 function filterByCat(category) {
   document.querySelectorAll(".card").forEach((box) => {
-    let boxCate = box.getAttribute("data-category");
-    if (boxCate === category) {
+    let boxCat = box.getAttribute("data-category");
+
+    if (category === "All" || boxCat === category) {
       box.style.display = "flex";
     } else {
       box.style.display = "none";

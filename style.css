@@ -141,3 +141,21 @@ display: inline;
 font-size: 2rem;
 font-weight: bold;
 }
+.filters {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+.filter {
+  background-color: #bde2ec;
+  color: #f1faff;
+  border: none;
+  border-radius: 10px;
+  width: 120px;
+  height: 40px;
+  font-size: 1.8rem;
+  cursor: pointer;
+}
+.filter:hover {
+  background-color: #eccea6;
+}
