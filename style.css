@@ -100,15 +100,15 @@ body {
 display: none;
 width: 80%;
 height: 450px;
-background-color: #f8e9e5;
+background-color: #e5f4f8;
 padding: 25px;
-border: 2px solid #d9b5ad;
+border: 2px solid #bce1ec;
 border-radius: 15px;
 margin: 30px auto;
 }
 .pop h3 {
 font-size: 3rem;
-color: #9b6870;
+color: #687e9b;
 text-align: center;
 margin-bottom: 20px;
 }
@@ -123,11 +123,11 @@ margin: 10px;
 }
 .entry h2, .entry p {
 font-size: 1.8rem;
-color: #805b60;
+color: #5b6b80;
 }
 #total {
 font-size: 2rem;
-color: #805b60;
+color: #5b6e80;
 text-align: right;
 margin-top: 20px;
 padding: 15px;
